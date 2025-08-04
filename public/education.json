@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "course_name": "SSC",
+    "institution": "Hazrath Omar Faruque (R.) Academy",
+    "passing_year": 2018,
+    "description": "Completed Secondary School Certificate (SSC) with a focus on science subjects, laying the foundation in mathematics, physics and chemistry."
+  },
+  {
+    "id": 2,
+    "course_name": "HSC",
+    "institution": "Sylhet Science & Technology College",
+    "passing_year": 2020,
+    "description": "Completed Higher Secondary Certificate (HSC) in the science stream with strong academic performance in mathematics and physics."
+  },
+  {
+    "id": 3,
+    "course_name": "B.Sc in CSE",
+    "institution": "Metropolitan University",
+    "passing_year": 2026,
+    "description": "Pursuing Bachelor of Science in Computer Science and Engineering, with coursework in data structures, algorithms, databases, and software engineering."
+  }
+]

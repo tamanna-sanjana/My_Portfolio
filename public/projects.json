@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "title": "React Portfolio",
+    "description": "A personal portfolio built with React and Tailwind",
+    "details": "A React Portfolio is a modern, responsive web application developed using the React.js framework. It serves as a digital resume and showcase platform for professionals—especially web developers and designers. Built with a component-based structure, the portfolio allows seamless navigation, dynamic rendering of content, and a clean user experience. It typically includes key sections such as:",
+    "image": "https://via.placeholder.com/400x200",
+    "category": "frontend",
+    "liveview": "http://localhost:5173/"
+  },
+  {
+    "id": 2,
+    "title": "Node.js API",
+    "description": "RESTful API using Express and MongoDB.",
+    "details": "A React Portfolio is a modern, responsive web application developed using the React.js framework. It serves as a digital resume and showcase platform for professionals—especially web developers and designers. Built with a component-based structure, the portfolio allows seamless navigation, dynamic rendering of content, and a clean user experience. It typically includes key sections such as:",
+    "image": "https://via.placeholder.com/400x200",
+    "category": "backend",
+     "liveview": "http://localhost:5173/"
+  },
+  {
+    "id": 3,
+    "title": "Fullstack Blog",
+    "description": "MERN stack blog platform with authentication.",
+    "details": "A React Portfolio is a modern, responsive web application developed using the React.js framework. It serves as a digital resume and showcase platform for professionals—especially web developers and designers. Built with a component-based structure, the portfolio allows seamless navigation, dynamic rendering of content, and a clean user experience. It typically includes key sections such as:",
+    "image": "https://via.placeholder.com/400x200",
+    "category": "frontend",
+     "liveview": "http://localhost:5173/"
+  },
+  {
+    "id": 4,
+    "title": "Fullstack Blog",
+    "description": "MERN stack blog platform with authentication.",
+    "details": "A React Portfolio is a modern, responsive web application developed using the React.js framework. It serves as a digital resume and showcase platform for professionals—especially web developers and designers. Built with a component-based structure, the portfolio allows seamless navigation, dynamic rendering of content, and a clean user experience. It typically includes key sections such as:",
+    "image": "https://via.placeholder.com/400x200",
+    "category": "frontend",
+     "liveview": "http://localhost:5173/"
+  },
+  {
+    "id": 5,
+    "title": "Fullstack Blog",
+    "description": "MERN stack blog platform with authentication.",
+    "details": "A React Portfolio is a modern, responsive web application developed using the React.js framework. It serves as a digital resume and showcase platform for professionals—especially web developers and designers. Built with a component-based structure, the portfolio allows seamless navigation, dynamic rendering of content, and a clean user experience. It typically includes key sections such as:",
+    "image": "https://via.placeholder.com/400x200",
+    "category": "frontend",
+     "liveview": "http://localhost:5173/"
+  },
+  {
+    "id": 6,
+    "title": "Fullstack Blog",
+    "description": "MERN stack blog platform with authentication.",
+    "details": "A React Portfolio is a modern, responsive web application developed using the React.js framework. It serves as a digital resume and showcase platform for professionals—especially web developers and designers. Built with a component-based structure, the portfolio allows seamless navigation, dynamic rendering of content, and a clean user experience. It typically includes key sections such as:",
+    "image": "https://via.placeholder.com/400x200",
+    "category": "frontend",
+     "liveview": "http://localhost:5173/"
+  },
+  {
+    "id": 7,
+    "title": "Fullstack Blog",
+    "description": "MERN stack blog platform with authentication.",
+    "details": "A React Portfolio is a modern, responsive web application developed using the React.js framework. It serves as a digital resume and showcase platform for professionals—especially web developers and designers. Built with a component-based structure, the portfolio allows seamless navigation, dynamic rendering of content, and a clean user experience. It typically includes key sections such as:",
+    "image": "https://via.placeholder.com/400x200",
+    "category": "frontend",
+     "liveview": "http://localhost:5173/"
+  },
+  {
+    "id": 8,
+    "title": "Fullstack Blog",
+    "description": "MERN stack blog platform with authentication.",
+    "details": "A React Portfolio is a modern, responsive web application developed using the React.js framework. It serves as a digital resume and showcase platform for professionals—especially web developers and designers. Built with a component-based structure, the portfolio allows seamless navigation, dynamic rendering of content, and a clean user experience. It typically includes key sections such as:",
+    "image": "https://via.placeholder.com/400x200",
+    "category": "frontend",
+     "liveview": "http://localhost:5173/"
+  }
+]

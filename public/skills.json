@@ -1,0 +1,16 @@
+{
+  "designSkills": [
+   
+    { "id": 1, "name": "Figma", "value": 85 },
+    { "id": 2, "name": "Design", "value": 90 }
+  ],
+  "devSkills": [
+    { "id": 3, "name": "HTML", "value": 100 },
+    { "id": 4, "name": "CSS", "value": 95 },
+    { "id": 5, "name": "JavaScript", "value": 80 },
+    { "id": 6, "name": "React", "value": 90 },
+    { "id": 7, "name": "Node.JS", "value": 90 },
+    { "id": 8, "name": "Express.JS", "value": 70 },
+    { "id": 9, "name": "MongoDB", "value": 60 }
+  ]
+}
