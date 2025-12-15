@@ -11,11 +11,11 @@ const Footer = () => {
           <span>. All Rights Reserved.</span>
         </div>
         <div className="flex items-center space-x-4">
-          <NavLink href="/terms" className="text-green-400 hover:underline">
+          <NavLink to="/terms" className="text-green-400 hover:underline">
             Terms & Policy
           </NavLink>
           <span className="text-gray-400">|</span>
-          <NavLink href="/disclaimer" className="hover:underline text-amber-400">
+          <NavLink to="/disclaimer" className="hover:underline text-amber-400">
             Disclaimer
           </NavLink>
         </div>

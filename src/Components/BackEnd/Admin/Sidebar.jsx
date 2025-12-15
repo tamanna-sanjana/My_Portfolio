@@ -10,7 +10,9 @@ import {
   FaInfoCircle,
   FaPlus,
   FaList,
+  FaEdit,
 } from "react-icons/fa";
+import { FaPencil } from "react-icons/fa6";
 import { IoIosArrowDown, IoIosArrowUp } from "react-icons/io";
 import { NavLink } from "react-router";
 
@@ -33,11 +35,11 @@ const Sidebar = () => {
       <nav className="flex flex-col space-y-4">
 
         {/* Dashboard */}
-        <h1 className="flex items-center gap-2 hover:text-yellow-400">
+        <NavLink to="/admindashboard/profile" className="flex items-center gap-2 hover:text-yellow-400">
           <FaHome /> Dashboard
-        </h1>
+        </NavLink>
 
-        {/* Services Dropdown */}
+        {/* Services Dropdown
         <div className="relative">
           <button onClick={() => toggle("services")} className="flex items-center justify-between w-full hover:text-yellow-400">
             <span className="flex items-center gap-2">
@@ -55,9 +57,9 @@ const Sidebar = () => {
               </NavLink>
             </div>
           )}
-        </div>
+        </div>  */}
 
-        {/* Education Dropdown */}
+        {/* Education Dropdown 
         <div className="relative">
           <button onClick={() => toggle("education")} className="flex items-center justify-between w-full hover:text-yellow-400">
             <span className="flex items-center gap-2">
@@ -70,14 +72,17 @@ const Sidebar = () => {
               <NavLink to="/admindashboard/addEdu" className="flex items-center gap-2 hover:text-yellow-400">
                 <FaPlus /> Add Education
               </NavLink>
+              <NavLink to="/admindashboard/editEdu" className="flex items-center gap-2 hover:text-yellow-400">
+                <FaPencil /> Edit Education
+              </NavLink>
               <NavLink to="/admindashboard/allEdu" className="flex items-center gap-2 hover:text-yellow-400">
                 <FaList /> All Education
               </NavLink>
             </div>
           )}
-        </div>
+        </div> */}
 
-        {/* Skills Dropdown */}
+        {/* Skills Dropdown 
         <div className="relative">
           <button onClick={() => toggle("skills")} className="flex items-center justify-between w-full hover:text-yellow-400">
             <span className="flex items-center gap-2">
@@ -87,15 +92,16 @@ const Sidebar = () => {
           </button>
           {open.skills && (
             <div className="ml-6 mt-1 space-y-2">
-              <NavLink to="/admindashboard/addSkill" className="flex items-center gap-2 hover:text-yellow-400">
+              <NavLink to="/admindashboard/addskill" className="flex items-center gap-2 hover:text-yellow-400">
                 <FaPlus /> Add Skill
               </NavLink>
-              <NavLink to="/admindashboard/allSkill" className="flex items-center gap-2 hover:text-yellow-400">
+              
+              <NavLink to="/admindashboard/allskill" className="flex items-center gap-2 hover:text-yellow-400">
                 <FaList /> All Skills
               </NavLink>
             </div>
           )}
-        </div>
+        </div>*/}
 
         {/* Projects Dropdown */}
         <div className="relative">
@@ -110,6 +116,9 @@ const Sidebar = () => {
               <NavLink to="/admindashboard/addPjt" className="flex items-center gap-2 hover:text-yellow-400">
                 <FaPlus /> Add Project
               </NavLink>
+              <NavLink to="/admindashboard/editPjt" className="flex items-center gap-2 hover:text-yellow-400">
+                <FaEdit /> Edit Project
+              </NavLink>
               <NavLink to="/admindashboard/allPjt" className="flex items-center gap-2 hover:text-yellow-400">
                 <FaList /> All Projects
               </NavLink>
@@ -117,25 +126,6 @@ const Sidebar = () => {
           )}
         </div>
 
-        {/* About Dropdown */}
-        <div className="relative">
-          <button onClick={() => toggle("about")} className="flex items-center justify-between w-full hover:text-yellow-400">
-            <span className="flex items-center gap-2">
-              <FaInfoCircle /> About
-            </span>
-            {open.about ? <IoIosArrowUp /> : <IoIosArrowDown />}
-          </button>
-          {open.about && (
-            <div className="ml-6 mt-1 space-y-2">
-              <NavLink to="/admindashboard/addAbt" className="flex items-center gap-2 hover:text-yellow-400">
-                <FaPlus /> Add About
-              </NavLink>
-              <NavLink to="/admindashboard/allAbt" className="flex items-center gap-2 hover:text-yellow-400">
-                <FaList /> All About
-              </NavLink>
-            </div>
-          )}
-        </div>
       </nav>
     </div>
   );

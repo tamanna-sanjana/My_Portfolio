@@ -1,9 +1,9 @@
 import React, { useState } from "react";
-import * as FaIcons from "react-icons/fa";
+import { NavLink } from "react-router";
 import Swal from "sweetalert2";
 
 const AllEdu = () => {
-  const [education] = useState([
+  const [education, setEducation] = useState([
     {
       degree: "Bachelor of Science in Computer Science",
       scl_name: "Metropolitan University",
@@ -27,24 +27,19 @@ const AllEdu = () => {
     },
   ]);
 
-  const handleEdit = (degree) => {
-    Swal.fire({
-      icon: "info",
-      title: `Editing "${degree}"`,
-      text: "Successfull Edited!",
-    });
-  };
 
   const handleDelete = (degree) => {
     Swal.fire({
       icon: "warning",
       title: `Delete "${degree}"?`,
-      text: "Are you Sure want to Delete it!",
+      text: "Are you sure you want to delete it?",
       showCancelButton: true,
       confirmButtonText: "Yes, delete it!",
       cancelButtonText: "Cancel",
     }).then((result) => {
       if (result.isConfirmed) {
+        const updated = education.filter((e) => e.degree !== degree);
+        setEducation(updated); 
         Swal.fire("Deleted!", `"${degree}" has been removed.`, "success");
       }
     });
@@ -69,33 +64,47 @@ const AllEdu = () => {
             </tr>
           </thead>
           <tbody>
-            {education.map((education, index) => {
-              const IconComponent = FaIcons[education.icon] || FaIcons.FaQuestionCircle;
-
-              return (
-                <tr key={index} className="hover:bg-gray-100 transition">
-                  <td className="py-2 px-4 border text-center">{index + 1}</td>
-                  <td className="py-2 px-4 border font-semibold">{education.degree}</td>
-                  <td className="py-2 px-4 border font-semibold">{education.scl_name}</td>
-                  <td className="py-2 px-4 border font-semibold">{education.passingyear}</td>
-                  <td className="py-2 px-4 border">{education.description}</td>
-                  <td className="py-2 px-4 border text-center space-x-2">
-                    <button
-                      onClick={() => handleEdit(education.degree)}
+            {education.map((edu, index) => (
+              <tr key={index} className="hover:bg-gray-100 transition">
+                <td className="py-2 px-4 border text-center">{index + 1}</td>
+                <td className="py-2 px-4 border font-semibold">{edu.degree}</td>
+                <td className="py-2 px-4 border font-semibold">
+                  {edu.scl_name}
+                </td>
+                <td className="py-2 px-4 border font-semibold">
+                  {edu.passingyear}
+                </td>
+                <td className="py-2 px-4 border">{edu.description}</td>
+                <td className="py-2 px-4 border text-center">
+                  <div className="flex justify-center items-center gap-2">
+                    <NavLink
+                      to="/admindashboard/editEdu"
+                      onClick={() => handleEdit(edu.degree)}
                       className="bg-yellow-400 text-black px-3 py-1 rounded hover:opacity-90"
                     >
                       Edit
-                    </button>
+                    </NavLink>
                     <button
-                      onClick={() => handleDelete(education.degree)}
+                      onClick={() => handleDelete(edu.degree)}
                       className="bg-red-500 text-white px-3 py-1 rounded hover:opacity-90"
                     >
                       Delete
                     </button>
-                  </td>
-                </tr>
-              );
-            })}
+                  </div>
+                </td>
+              </tr>
+            ))}
+
+            {education.length === 0 && (
+              <tr>
+                <td
+                  colSpan="6"
+                  className="py-4 text-center text-gray-500 border"
+                >
+                  No education records available.
+                </td>
+              </tr>
+            )}
           </tbody>
         </table>
       </div>

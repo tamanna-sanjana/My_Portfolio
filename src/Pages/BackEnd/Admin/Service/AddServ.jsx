@@ -1,83 +1,85 @@
 import React, { useState } from "react";
+import { FaPlus } from "react-icons/fa";
+import Swal from "sweetalert2";
 
-const AddServ = () => {
-  const [formData, setFormData] = useState({
-    icon: "",
-    title: "",
-    description: "",
-  });
-
-  const handleChange = (e) => {
-    const { name, value } = e.target;
-    setFormData((prev) => ({
-      ...prev,
-      [name]: value,
-    }));
-  };
+const AddService = ({ onAdd }) => {
+  const [icon, setIcon] = useState("");
+  const [title, setTitle] = useState("");
+  const [description, setDescription] = useState("");
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    console.log("Service Data:", formData);
-    alert("Service added!");
-    setFormData({ icon: "", title: "", description: "" });
+
+    if (!icon || !title || !description) {
+      Swal.fire("Error", "Please fill in all fields", "error");
+      return;
+    }
+
+    const newService = { icon, title, description };
+    onAdd(newService);
+
+    Swal.fire("Success", "Service added successfully!", "success");
+
+    // reset form
+    setIcon("");
+    setTitle("");
+    setDescription("");
   };
 
   return (
-    <div className="max-w-lg mx-auto mt-10 bg-white text-black shadow-md rounded-lg p-6">
-      <h2 className="text-4xl font-extrabold mb-4 text-center text-gray-800">Add New Service</h2>
+    <section className="bg-white text-black py-12 px-4">
+      <h2 className="text-2xl font-semibold mb-6 flex items-center gap-2">
+        <FaPlus /> Add New Service
+      </h2>
 
-      <form onSubmit={handleSubmit} className="space-y-4">
-        {/* Icon */}
-        <div>
-          <label className="block text-sm font-medium text-gray-200">Icon</label>
+      <form
+        onSubmit={handleSubmit}
+        className="max-w-lg mx-auto bg-gray-300 p-6 rounded-lg shadow-md"
+      >
+        <div className="mb-4">
+          <label className="block mb-2">Icon (React Icon name)</label>
           <input
             type="text"
-            name="icon"
-            placeholder="icon FaCode"
-            value={formData.icon}
-            onChange={handleChange}
-            className="w-full mt-1 p-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-blue-400"
-            required
+            value={icon}
+            onChange={(e) => setIcon(e.target.value)}
+            placeholder="Example: FaDesktop"
+            className="w-full p-2 rounded bg-gray-200 border border-gray-700"
+          />
+          <p className="text-sm text-gray-400 mt-1">
+            (Use any icon name from react-icons)
+          </p>
+        </div>
+
+        <div className="mb-4">
+          <label className="block mb-2">Title</label>
+          <input
+            type="text"
+            value={title}
+            onChange={(e) => setTitle(e.target.value)}
+            placeholder="Service Title"
+            className="w-full p-2 rounded bg-gray-200 border border-gray-700"
           />
         </div>
 
-        {/* Title */}
-        <div>
-          <label className="block text-sm font-medium text-gray-200">Title</label>
-          <input
-            type="text"
-            name="title"
-            placeholder="Enter service title"
-            value={formData.title}
-            onChange={handleChange}
-            className="w-full mt-1 p-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-blue-400"
-            required
-          />
-        </div>
-
-        {/* Description */}
-        <div>
-          <label className="block text-sm font-medium text-gray-200">Description</label>
+        <div className="mb-4">
+          <label className="block mb-2">Description</label>
           <textarea
-            name="description"
-            placeholder="Enter service description"
-            value={formData.description}
-            onChange={handleChange}
-            rows={4}
-            className="w-full mt-1 p-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-blue-400"
-            required
-          ></textarea>
+            value={description}
+            onChange={(e) => setDescription(e.target.value)}
+            placeholder="Service Description"
+            className="w-full p-2 rounded bg-gray-200 border border-gray-700"
+          />
         </div>
 
         <button
           type="submit"
-          className="w-full bg-gradient-to-r from-blue-500 to-purple-600 text-white py-2 rounded-md hover:opacity-90 transition"
+          className="bg-green-800 hover:bg-green-600 text-black font-semibold py-2 px-4 rounded w-full"
         >
           Add Service
         </button>
       </form>
-    </div>
+    </section>
   );
 };
 
-export default AddServ;
+export default AddService;

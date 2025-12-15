@@ -66,7 +66,7 @@ const Navbar = () => {
         {/* Navbar End - Social Icons */}
         <div className="navbar-end space-x-2 md:space-x-4">
           <a
-            href="https://github.com/tamanna-sanjana"
+            href="https://github.com/tamannasanjana"
             target="_blank"
             rel="noopener noreferrer"
             className="btn btn-square bg-neutral bg-opacity-80 hover:bg-opacity-100 transition"

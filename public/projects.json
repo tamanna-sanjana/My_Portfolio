@@ -1,74 +1,312 @@
 [
   {
-    "id": 1,
-    "title": "React Portfolio",
-    "description": "A personal portfolio built with React and Tailwind",
-    "details": "A React Portfolio is a modern, responsive web application developed using the React.js framework. It serves as a digital resume and showcase platform for professionals—especially web developers and designers. Built with a component-based structure, the portfolio allows seamless navigation, dynamic rendering of content, and a clean user experience. It typically includes key sections such as:",
-    "image": "https://via.placeholder.com/400x200",
-    "category": "frontend",
-    "liveview": "http://localhost:5173/"
-  },
+  "id": 1,
+  "title": "Espresso Emporium – Coffee Shop Website",
+  "subtitle": "Modern Coffee Shop Web Application",
+  "description": "Espresso Emporium is a modern and visually appealing coffee shop website designed for users to explore premium coffee options, view product details, and place custom orders. The UI is built to deliver a warm, elegant café experience with interactive elements, animations, and fully responsive layouts.",
+  "coverImage": "https://i.ibb.co.com/ZpsNXwYc/Screenshot-2025-12-05-213403.png",
+  "features": [
+    "Fully responsive premium design",
+    "Interactive coffee listing with hover effects",
+    "Add–to–cart and product detail preview",
+    "Smooth animations and fade transitions",
+    "Reusable components and clean architecture"
+  ],
+  "technologies": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "React",
+    "Tailwind CSS",
+    "Node.js",
+    "Express.js",
+    "MongoDB"
+  ],
+  "liveLink": "https://my-espresso-emporium.netlify.app/",
+  "github": "https://github.com/",
+  "sourceCode": "https://github.com/tamannasanjana/Espresso",
+  "category": "backend"
+},
   {
-    "id": 2,
-    "title": "Node.js API",
-    "description": "RESTful API using Express and MongoDB.",
-    "details": "A React Portfolio is a modern, responsive web application developed using the React.js framework. It serves as a digital resume and showcase platform for professionals—especially web developers and designers. Built with a component-based structure, the portfolio allows seamless navigation, dynamic rendering of content, and a clean user experience. It typically includes key sections such as:",
-    "image": "https://via.placeholder.com/400x200",
-    "category": "backend",
-     "liveview": "http://localhost:5173/"
-  },
+  "id": 2,
+  "title": "Espresso Emporium – Coffee Shop Website",
+  "subtitle": "Modern Coffee Shop Web Application",
+  "description": "Espresso Emporium is a modern and visually appealing coffee shop website designed for users to explore premium coffee options, view product details, and place custom orders. The UI is built to deliver a warm, elegant café experience with interactive elements, animations, and fully responsive layouts.",
+  "coverImage": "https://i.ibb.co.com/ZpsNXwYc/Screenshot-2025-12-05-213403.png",
+  "features": [
+    "Fully responsive premium design",
+    "Interactive coffee listing with hover effects",
+    "Add–to–cart and product detail preview",
+    "Smooth animations and fade transitions",
+    "Reusable components and clean architecture"
+  ],
+  "technologies": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "React",
+    "Tailwind CSS",
+    "Node.js",
+    "Express.js",
+    "MongoDB"
+  ],
+  "liveLink": "https://my-espresso-emporium.netlify.app/",
+  "github": "https://github.com/",
+  "sourceCode": "https://github.com/tamannasanjana/Espresso",
+  "category": "frontend"
+},
   {
-    "id": 3,
-    "title": "Fullstack Blog",
-    "description": "MERN stack blog platform with authentication.",
-    "details": "A React Portfolio is a modern, responsive web application developed using the React.js framework. It serves as a digital resume and showcase platform for professionals—especially web developers and designers. Built with a component-based structure, the portfolio allows seamless navigation, dynamic rendering of content, and a clean user experience. It typically includes key sections such as:",
-    "image": "https://via.placeholder.com/400x200",
-    "category": "frontend",
-     "liveview": "http://localhost:5173/"
-  },
+  "id": 3,
+  "title": "Espresso Emporium – Coffee Shop Website",
+  "subtitle": "Modern Coffee Shop Web Application",
+  "description": "Espresso Emporium is a modern and visually appealing coffee shop website designed for users to explore premium coffee options, view product details, and place custom orders. The UI is built to deliver a warm, elegant café experience with interactive elements, animations, and fully responsive layouts.",
+  "coverImage": "https://i.ibb.co.com/ZpsNXwYc/Screenshot-2025-12-05-213403.png",
+  "features": [
+    "Fully responsive premium design",
+    "Interactive coffee listing with hover effects",
+    "Add–to–cart and product detail preview",
+    "Smooth animations and fade transitions",
+    "Reusable components and clean architecture"
+  ],
+  "technologies": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "React",
+    "Tailwind CSS",
+    "Node.js",
+    "Express.js",
+    "MongoDB"
+  ],
+  "liveLink": "https://my-espresso-emporium.netlify.app/",
+  "github": "https://github.com/",
+  "sourceCode": "https://github.com/tamannasanjana/Espresso",
+  "category": "frontend"
+},
   {
-    "id": 4,
-    "title": "Fullstack Blog",
-    "description": "MERN stack blog platform with authentication.",
-    "details": "A React Portfolio is a modern, responsive web application developed using the React.js framework. It serves as a digital resume and showcase platform for professionals—especially web developers and designers. Built with a component-based structure, the portfolio allows seamless navigation, dynamic rendering of content, and a clean user experience. It typically includes key sections such as:",
-    "image": "https://via.placeholder.com/400x200",
-    "category": "frontend",
-     "liveview": "http://localhost:5173/"
-  },
+  "id": 4,
+  "title": "Espresso Emporium – Coffee Shop Website",
+  "subtitle": "Modern Coffee Shop Web Application",
+  "description": "Espresso Emporium is a modern and visually appealing coffee shop website designed for users to explore premium coffee options, view product details, and place custom orders. The UI is built to deliver a warm, elegant café experience with interactive elements, animations, and fully responsive layouts.",
+  "coverImage": "https://i.ibb.co.com/ZpsNXwYc/Screenshot-2025-12-05-213403.png",
+  "features": [
+    "Fully responsive premium design",
+    "Interactive coffee listing with hover effects",
+    "Add–to–cart and product detail preview",
+    "Smooth animations and fade transitions",
+    "Reusable components and clean architecture"
+  ],
+  "technologies": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "React",
+    "Tailwind CSS",
+    "Node.js",
+    "Express.js",
+    "MongoDB"
+  ],
+  "liveLink": "https://my-espresso-emporium.netlify.app/",
+  "github": "https://github.com/",
+  "sourceCode": "https://github.com/tamannasanjana/Espresso",
+  "category": "backend"
+},
   {
-    "id": 5,
-    "title": "Fullstack Blog",
-    "description": "MERN stack blog platform with authentication.",
-    "details": "A React Portfolio is a modern, responsive web application developed using the React.js framework. It serves as a digital resume and showcase platform for professionals—especially web developers and designers. Built with a component-based structure, the portfolio allows seamless navigation, dynamic rendering of content, and a clean user experience. It typically includes key sections such as:",
-    "image": "https://via.placeholder.com/400x200",
-    "category": "frontend",
-     "liveview": "http://localhost:5173/"
-  },
+  "id": 5,
+  "title": "Espresso Emporium – Coffee Shop Website",
+  "subtitle": "Modern Coffee Shop Web Application",
+  "description": "Espresso Emporium is a modern and visually appealing coffee shop website designed for users to explore premium coffee options, view product details, and place custom orders. The UI is built to deliver a warm, elegant café experience with interactive elements, animations, and fully responsive layouts.",
+  "coverImage": "https://i.ibb.co.com/ZpsNXwYc/Screenshot-2025-12-05-213403.png",
+  "features": [
+    "Fully responsive premium design",
+    "Interactive coffee listing with hover effects",
+    "Add–to–cart and product detail preview",
+    "Smooth animations and fade transitions",
+    "Reusable components and clean architecture"
+  ],
+  "technologies": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "React",
+    "Tailwind CSS",
+    "Node.js",
+    "Express.js",
+    "MongoDB"
+  ],
+  "liveLink": "https://my-espresso-emporium.netlify.app/",
+  "github": "https://github.com/",
+  "sourceCode": "https://github.com/tamannasanjana/Espresso",
+  "category": "backend"
+},
   {
-    "id": 6,
-    "title": "Fullstack Blog",
-    "description": "MERN stack blog platform with authentication.",
-    "details": "A React Portfolio is a modern, responsive web application developed using the React.js framework. It serves as a digital resume and showcase platform for professionals—especially web developers and designers. Built with a component-based structure, the portfolio allows seamless navigation, dynamic rendering of content, and a clean user experience. It typically includes key sections such as:",
-    "image": "https://via.placeholder.com/400x200",
-    "category": "frontend",
-     "liveview": "http://localhost:5173/"
-  },
+  "id": 6,
+  "title": "Espresso Emporium – Coffee Shop Website",
+  "subtitle": "Modern Coffee Shop Web Application",
+  "description": "Espresso Emporium is a modern and visually appealing coffee shop website designed for users to explore premium coffee options, view product details, and place custom orders. The UI is built to deliver a warm, elegant café experience with interactive elements, animations, and fully responsive layouts.",
+  "coverImage": "https://i.ibb.co.com/ZpsNXwYc/Screenshot-2025-12-05-213403.png",
+  "features": [
+    "Fully responsive premium design",
+    "Interactive coffee listing with hover effects",
+    "Add–to–cart and product detail preview",
+    "Smooth animations and fade transitions",
+    "Reusable components and clean architecture"
+  ],
+  "technologies": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "React",
+    "Tailwind CSS",
+    "Node.js",
+    "Express.js",
+    "MongoDB"
+  ],
+  "liveLink": "https://my-espresso-emporium.netlify.app/",
+  "github": "https://github.com/",
+  "sourceCode": "https://github.com/tamannasanjana/Espresso",
+  "category": "frontend"
+},
   {
-    "id": 7,
-    "title": "Fullstack Blog",
-    "description": "MERN stack blog platform with authentication.",
-    "details": "A React Portfolio is a modern, responsive web application developed using the React.js framework. It serves as a digital resume and showcase platform for professionals—especially web developers and designers. Built with a component-based structure, the portfolio allows seamless navigation, dynamic rendering of content, and a clean user experience. It typically includes key sections such as:",
-    "image": "https://via.placeholder.com/400x200",
-    "category": "frontend",
-     "liveview": "http://localhost:5173/"
-  },
+  "id": 7,
+  "title": "Espresso Emporium – Coffee Shop Website",
+  "subtitle": "Modern Coffee Shop Web Application",
+  "description": "Espresso Emporium is a modern and visually appealing coffee shop website designed for users to explore premium coffee options, view product details, and place custom orders. The UI is built to deliver a warm, elegant café experience with interactive elements, animations, and fully responsive layouts.",
+  "coverImage": "https://i.ibb.co.com/ZpsNXwYc/Screenshot-2025-12-05-213403.png",
+  "features": [
+    "Fully responsive premium design",
+    "Interactive coffee listing with hover effects",
+    "Add–to–cart and product detail preview",
+    "Smooth animations and fade transitions",
+    "Reusable components and clean architecture"
+  ],
+  "technologies": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "React",
+    "Tailwind CSS",
+    "Node.js",
+    "Express.js",
+    "MongoDB"
+  ],
+  "liveLink": "https://my-espresso-emporium.netlify.app/",
+  "github": "https://github.com/",
+  "sourceCode": "https://github.com/tamannasanjana/Espresso",
+  "category": "frontend"
+},
   {
-    "id": 8,
-    "title": "Fullstack Blog",
-    "description": "MERN stack blog platform with authentication.",
-    "details": "A React Portfolio is a modern, responsive web application developed using the React.js framework. It serves as a digital resume and showcase platform for professionals—especially web developers and designers. Built with a component-based structure, the portfolio allows seamless navigation, dynamic rendering of content, and a clean user experience. It typically includes key sections such as:",
-    "image": "https://via.placeholder.com/400x200",
-    "category": "frontend",
-     "liveview": "http://localhost:5173/"
-  }
+  "id": 8,
+  "title": "Espresso Emporium – Coffee Shop Website",
+  "subtitle": "Modern Coffee Shop Web Application",
+  "description": "Espresso Emporium is a modern and visually appealing coffee shop website designed for users to explore premium coffee options, view product details, and place custom orders. The UI is built to deliver a warm, elegant café experience with interactive elements, animations, and fully responsive layouts.",
+  "coverImage": "https://i.ibb.co.com/ZpsNXwYc/Screenshot-2025-12-05-213403.png",
+  "features": [
+    "Fully responsive premium design",
+    "Interactive coffee listing with hover effects",
+    "Add–to–cart and product detail preview",
+    "Smooth animations and fade transitions",
+    "Reusable components and clean architecture"
+  ],
+  "technologies": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "React",
+    "Tailwind CSS",
+    "Node.js",
+    "Express.js",
+    "MongoDB"
+  ],
+  "liveLink": "https://my-espresso-emporium.netlify.app/",
+  "github": "https://github.com/",
+  "sourceCode": "https://github.com/tamannasanjana/Espresso",
+  "category": "backend"
+},
+  {
+  "id": 9,
+  "title": "Espresso Emporium – Coffee Shop Website",
+  "subtitle": "Modern Coffee Shop Web Application",
+  "description": "Espresso Emporium is a modern and visually appealing coffee shop website designed for users to explore premium coffee options, view product details, and place custom orders. The UI is built to deliver a warm, elegant café experience with interactive elements, animations, and fully responsive layouts.",
+  "coverImage": "https://i.ibb.co.com/ZpsNXwYc/Screenshot-2025-12-05-213403.png",
+  "features": [
+    "Fully responsive premium design",
+    "Interactive coffee listing with hover effects",
+    "Add–to–cart and product detail preview",
+    "Smooth animations and fade transitions",
+    "Reusable components and clean architecture"
+  ],
+  "technologies": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "React",
+    "Tailwind CSS",
+    "Node.js",
+    "Express.js",
+    "MongoDB"
+  ],
+  "liveLink": "https://my-espresso-emporium.netlify.app/",
+  "github": "https://github.com/",
+  "sourceCode": "https://github.com/tamannasanjana/Espresso",
+  "category": "backend"
+},
+  {
+  "id": 10,
+  "title": "Espresso Emporium – Coffee Shop Website",
+  "subtitle": "Modern Coffee Shop Web Application",
+  "description": "Espresso Emporium is a modern and visually appealing coffee shop website designed for users to explore premium coffee options, view product details, and place custom orders. The UI is built to deliver a warm, elegant café experience with interactive elements, animations, and fully responsive layouts.",
+  "coverImage": "https://i.ibb.co.com/ZpsNXwYc/Screenshot-2025-12-05-213403.png",
+  "features": [
+    "Fully responsive premium design",
+    "Interactive coffee listing with hover effects",
+    "Add–to–cart and product detail preview",
+    "Smooth animations and fade transitions",
+    "Reusable components and clean architecture"
+  ],
+  "technologies": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "React",
+    "Tailwind CSS",
+    "Node.js",
+    "Express.js",
+    "MongoDB"
+  ],
+  "liveLink": "https://my-espresso-emporium.netlify.app/",
+  "github": "https://github.com/",
+  "sourceCode": "https://github.com/tamannasanjana/Espresso",
+  "category": "frontend"
+},
+  {
+  "id": 11,
+  "title": "Espresso Emporium – Coffee Shop Website",
+  "subtitle": "Modern Coffee Shop Web Application",
+  "description": "Espresso Emporium is a modern and visually appealing coffee shop website designed for users to explore premium coffee options, view product details, and place custom orders. The UI is built to deliver a warm, elegant café experience with interactive elements, animations, and fully responsive layouts.",
+  "coverImage": "https://i.ibb.co.com/ZpsNXwYc/Screenshot-2025-12-05-213403.png",
+  "features": [
+    "Fully responsive premium design",
+    "Interactive coffee listing with hover effects",
+    "Add–to–cart and product detail preview",
+    "Smooth animations and fade transitions",
+    "Reusable components and clean architecture"
+  ],
+  "technologies": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "React",
+    "Tailwind CSS",
+    "Node.js",
+    "Express.js",
+    "MongoDB"
+  ],
+  "liveLink": "https://my-espresso-emporium.netlify.app/",
+  "github": "https://github.com/",
+  "sourceCode": "https://github.com/tamannasanjana/Espresso",
+  "category": "backend"
+}
+
+  
 ]

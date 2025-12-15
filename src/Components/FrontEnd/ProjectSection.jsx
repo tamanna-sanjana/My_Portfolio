@@ -1,20 +1,17 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
-import projectData from "../../../public/projects.json";
-import { NavLink } from "react-router";
+import { useLoaderData, NavLink } from "react-router";
 
 const ProjectSection = () => {
-  const [filter, setFilter] = useState("all");
-  const [visibleCount, setVisibleCount] = useState(6);
+  const loadedProjects = useLoaderData(); // load projects from loader
+  const [currentPage, setCurrentPage] = useState(1);
+  const projectsPerPage = 6;
 
-  const filteredProjects =
-    filter === "all"
-      ? projectData
-      : projectData.filter((proj) => proj.category === filter);
-
-  const visibleProjects = filteredProjects.slice(0, visibleCount);
-  const handleSeeMore = () => setVisibleCount((prev) => prev + 6);
-  const showSeeMore = visibleCount < filteredProjects.length;
+  // Pagination calculation
+  const totalPages = Math.ceil(loadedProjects.length / projectsPerPage);
+  const indexOfLast = currentPage * projectsPerPage;
+  const indexOfFirst = indexOfLast - projectsPerPage;
+  const currentProjects = loadedProjects.slice(indexOfFirst, indexOfLast);
 
   const fadeUpVariant = {
     hidden: { opacity: 0, y: 30 },
@@ -27,6 +24,10 @@ const ProjectSection = () => {
         ease: "easeOut",
       },
     }),
+  };
+
+  const handlePageChange = (page) => {
+    if (page >= 1 && page <= totalPages) setCurrentPage(page);
   };
 
   return (
@@ -44,60 +45,39 @@ const ProjectSection = () => {
         </h1>
         <h2 className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-3xl sm:text-4xl font-semibold z-10">
           My Projects
-          <span className="block h-1 bg-amber-400 mt-2 w-24 mx-auto"></span>
+          <span className="block h-1 bg-amber-500 mt-2 w-24 mx-auto"></span>
         </h2>
-      </motion.div>
-
-      {/* Filter Buttons */}
-      <motion.div
-        className="flex flex-wrap justify-center gap-4 mb-12"
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true }}
-        variants={fadeUpVariant}
-      >
-        {["all", "frontend", "backend"].map((cat) => (
-          <button
-            key={cat}
-            onClick={() => {
-              setFilter(cat);
-              setVisibleCount(6);
-            }}
-            className={`px-5 py-2 rounded-full text-sm capitalize transition ${
-              filter === cat
-                ? "bg-amber-400 text-white"
-                : "bg-gray-700 hover:bg-amber-400"
-            }`}
-          >
-            {cat}
-          </button>
-        ))}
       </motion.div>
 
       {/* Projects Grid */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
-        {visibleProjects.map((project, index) => (
+        {currentProjects.map((project, index) => (
           <motion.div
-            key={project.id}
-            className="bg-[#2a2d2e] rounded-xl overflow-hidden shadow-md hover:shadow-lg transition-shadow flex flex-col h-full"
+            key={project._id}
+            className="relative rounded-2xl border border-gray-700 shadow-lg hover:shadow-amber-300/60 transition-all overflow-hidden bg-[#2a2d2e] flex flex-col"
             custom={index}
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
             variants={fadeUpVariant}
           >
+            {/* Cover Image */}
             <img
-              src={project.image}
+              src={project.coverImage}
               alt={project.title}
               className="w-full h-52 sm:h-56 md:h-64 object-cover"
             />
-            <div className="p-5 flex flex-col justify-between flex-1">
+
+            {/* Content */}
+            <div className="p-5 flex flex-col flex-1 justify-between">
               <div>
                 <h3 className="text-xl font-semibold mb-2">{project.title}</h3>
-                <p className="text-gray-300">{project.description}</p>
+                <ProjectDescription description={project.description} />
               </div>
+
+              {/* View More Button always at bottom */}
               <NavLink
-                to={`/project/${project.id}`}
+                to={`/project/${project._id}`}
                 className="mt-4 bg-green-600 hover:bg-green-700 text-white text-center font-medium py-2 px-4 rounded-lg transition"
               >
                 View More
@@ -107,24 +87,72 @@ const ProjectSection = () => {
         ))}
       </div>
 
-      {/* See More Button */}
-      {showSeeMore && (
+      {/* Pagination */}
+      {totalPages > 1 && (
         <motion.div
-          className="mt-12 text-center"
+          className="mt-12 flex justify-center items-center gap-2 flex-wrap"
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
           variants={fadeUpVariant}
         >
           <button
-            onClick={handleSeeMore}
-            className="bg-amber-400 hover:bg-amber-500 transition px-6 py-2 rounded-full text-white font-semibold"
+            onClick={() => handlePageChange(currentPage - 1)}
+            disabled={currentPage === 1}
+            className="px-4 py-2 bg-gray-700 hover:bg-amber-500 text-white rounded disabled:opacity-50"
           >
-            See More
+            Prev
+          </button>
+
+          {Array.from({ length: totalPages }, (_, i) => (
+            <button
+              key={i + 1}
+              onClick={() => handlePageChange(i + 1)}
+              className={`px-4 py-2 rounded ${
+                currentPage === i + 1
+                  ? "bg-amber-500 text-white"
+                  : "bg-gray-700 hover:bg-amber-500"
+              }`}
+            >
+              {i + 1}
+            </button>
+          ))}
+
+          <button
+            onClick={() => handlePageChange(currentPage + 1)}
+            disabled={currentPage === totalPages}
+            className="px-4 py-2 bg-gray-700 hover:bg-amber-500 text-white rounded disabled:opacity-50"
+          >
+            Next
           </button>
         </motion.div>
       )}
     </section>
+  );
+};
+
+// Component to handle description truncation + See More / See Less
+const ProjectDescription = ({ description }) => {
+  const [showMore, setShowMore] = useState(false);
+  const charLimit = 200; // ~4-5 lines
+
+  if (!description) return null;
+
+  const isLong = description.length > charLimit;
+  const displayedText = showMore || !isLong ? description : description.slice(0, charLimit) + "...";
+
+  return (
+    <div className="text-gray-300 mb-2">
+      <p>{displayedText}</p>
+      {isLong && (
+        <button
+          onClick={() => setShowMore(!showMore)}
+          className="text-amber-500 text-sm underline mt-1"
+        >
+          {showMore ? "See Less" : "See More"}
+        </button>
+      )}
+    </div>
   );
 };
 

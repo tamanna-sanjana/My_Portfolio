@@ -1,58 +1,75 @@
-import React, { useEffect, useState } from 'react';
-import { motion } from 'framer-motion';
+import React from "react";
+import { motion } from "framer-motion";
+import { FaUniversity, FaSchool } from "react-icons/fa";
+import { MdSchool } from "react-icons/md";
+
+const educationData = [
+  {
+    title: "Secondary School Certificate (SSC)",
+    institute: "Hazrath Omar Faruque (R.) Academy",
+    year: "2016 – 2018",
+    icon: <FaSchool className="text-4xl text-green-400" />,
+  },
+  {
+    title: "Higher Secondary Certificate (HSC)",
+    institute: "Sylhet Science & Technology College",
+    year: "2018 – 2020",
+    icon: <MdSchool className="text-4xl text-green-400" />,
+  },
+  {
+    title: "B.Sc. in Computer Science & Engineering",
+    institute: "Metropolitan University, Sylhet",
+    year: "2022 – Present",
+    icon: <FaUniversity className="text-4xl text-green-400" />,
+  },
+];
 
 const Education = () => {
-  const [education, setEducation] = useState([]);
-
-  useEffect(() => {
-    fetch('/education.json')
-      .then(res => res.json())
-      .then(data => {
-        setEducation(data || []);
-        console.log(data);
-      })
-      .catch(err => console.error("Failed to fetch education:", err));
-  }, []);
-
   return (
-    <motion.div
-      className="px-4 md:px-20 py-10 bg-[#111]"
-      initial={{ opacity: 0 }}
-      whileInView={{ opacity: 1 }}
-      transition={{ duration: 0.8 }}
-      viewport={{ once: true }}
-    >
-      {/* Title */}
-      <motion.p
-        className="text-center text-3xl md:text-5xl font-bold mb-10 text-white"
-        initial={{ y: -40, opacity: 0 }}
-        whileInView={{ y: 0, opacity: 1 }}
-        transition={{ duration: 0.6 }}
-        viewport={{ once: true }}
-      >
-        My Education
-      </motion.p>
+    <div className="py-16 bg-[#111] text-white">
+      <h2 className="text-3xl sm:text-4xl font-bold text-center mb-12">
+        Education
+      </h2>
 
-      {/* Education Cards */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 px-2 sm:px-4 md:px-10">
-        {education.map((item, index) => (
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 px-6 md:px-12">
+
+        {educationData.map((edu, index) => (
           <motion.div
             key={index}
-            className="bg-base-100 shadow-2xl rounded-xl p-6 transition-transform transform text-white"
-            initial={{ opacity: 0, scale: 0.9 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.5, delay: index * 0.1 }}
-            viewport={{ once: true }}
-            whileHover={{ scale: 1.05 }}
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.4, delay: index * 0.15 }}
+            whileHover={{ scale: 1.03 }}
+            className="relative rounded-2xl border border-gray-700 bg-[#111525] 
+                       p-8 text-center shadow-lg hover:shadow-green-500/50 
+                       transition-all overflow-hidden"
           >
-            <h2 className="text-xl md:text-2xl font-semibold">{item.course_name}</h2>
-            <h3 className="text-lg md:text-xl font-medium mt-1">{item.institution}</h3>
-            <h4 className="text-md md:text-lg mt-1">{item.passing_year}</h4>
-            <p className="text-base mt-3">{item.description}</p>
+            {/* Soft diagonal lines background */}
+            <div className="absolute inset-0 opacity-10 pointer-events-none">
+              <div className="w-full h-full bg-[url('/lines.svg')] bg-cover"></div>
+            </div>
+
+            {/* Icon */}
+            <div className="mb-4 flex justify-center">{edu.icon}</div>
+
+            {/* Title */}
+            <h3 className="text-xl font-semibold leading-snug mb-2">
+              {edu.title}
+            </h3>
+
+            {/* Institute */}
+            <p className="text-gray-300 mb-2">{edu.institute}</p>
+
+            {/* Year */}
+            <p className="text-green-400 font-medium mb-1">{edu.year}</p>
+
+            {/* Result */}
+            <p className="text-gray-300">{edu.result}</p>
           </motion.div>
         ))}
+
       </div>
-    </motion.div>
+    </div>
   );
 };
 
